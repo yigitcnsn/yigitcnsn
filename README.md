@@ -24,7 +24,7 @@
 
 - **Engram &amp; macOS Tools** (`Swift 5.10`, `SwiftUI`, `WidgetKit`, `IOKit`) — *Engram* (iCloud Markdown &amp; PencilKit note app), *AIUsageTracker* (MenuBarExtra &amp; WidgetKit quota monitor), and *KeyboardManager* (custom `0xFF1C` USB HID RGB lighting driver).
 - **LarGer** (`Flutter`, `Dart`) — Local-first mobile workout, routine, and PR progression tracker.
-- **Vanguard32 &amp; Power Electronics** (`C++`, `ESP32-S3`, `STM32`, `nRF52`, `KiCad 10`) — 433 MHz Sub-GHz spectrum analyzer (`Vanguard32`), 6-channel 15A 19.53 kHz MOSFET PWM LED controller PCB, and industrial Python/Modbus automated test equipment (`ORTEQ`).
+- **Vanguard32 &amp; Power Electronics** (`C++`, `ESP32-S3`, `STM32`, `nRF52`, `KiCad 10`) — 433 MHz Sub-GHz spectrum analyzer (`Vanguard32`), 6-channel 15A 19.53 kHz MOSFET PWM LED controller PCB.
 
 </details>
 
